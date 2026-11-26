@@ -1,0 +1,8 @@
+Результаты классификации:
+==================================================
+a-beautiful-domestic-cat-is-resting-in-a-light-warm-room-a-gray-shorthair-cat-with-green-eyes-looking-at-the-camera-free-photo.jpg: cat (96.69%)
+black-curiously-kitten-outdoors-in-the-grass-summer-copy-space-pet-and-domestic-cat-concept-copy-space-and-place-for-advertising-photo.jpg: cat (69.61%)
+brown-short-coated-dog-sitting-on-white-floor-free-photo.jpeg: dog (58.94%)
+green-trolleybus-rides-through-the-streets-of-the-city-photo.jpg: bus (94.30%)
+mature-woman-checking-blood-pressure-close-up-view-of-a-blood-pressure-monito-on-hand-digital-tonometr-on-human-hand-portrait-of-senior-woman-measuring-her-blood-pressure-photo.jpg: human (90.95%)
+young-asian-man-thumbs-up-or-ok-hand-sign-photo.jpg: human (99.59%)
